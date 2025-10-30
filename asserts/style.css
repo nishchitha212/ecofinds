@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+form {
+  margin: 10px 0;
+}
+button {
+  background: green;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+}
+div {
+  margin: 10px 0;
+}
